@@ -1,0 +1,17 @@
+{
+  "name": "stremio-adult-channels",
+  "version": "2.0.0",
+  "description": "Stremio addon Adult Channels dari adultiptv.net",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.7.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
